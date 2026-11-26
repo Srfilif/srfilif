@@ -1,98 +1,104 @@
-<h1 align="center">Hi , I'm <a href="https://srfilif.github.io" target="_blank">🏄‍♂️ SrFilif Developer</a><br><h5 align="center">Full Stack Developer | Content Creator</h5></h1>
-
-
-
-<p align="center">
-   Hi, I'm SrFilif, a passionate Full Stack Developer with experience in creating video games, developing applications, and configuring web servers. 
-   I constantly seek to expand my knowledge and enjoy sharing it through my YouTube channel. Feel free to explore my social networks below!
-</p>
-
 <div align="center">
-   <a href="https://discordapp.com/users/992192916414005309">
-      <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-   </a> <a href="https://www.facebook.com/SrFilif/">
-      <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook">
-   </a>
-   <a href="https://www.instagram.com/SrFilif">
-      <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram">
-   </a>
-   <a href="https://www.linkedin.com/in/srfilif/">
-      <img src="https://img.shields.io/badge/LinkedIn%20-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-   </a>
-   <a href="https://www.tiktok.com/@srfilif">
-      <img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" alt="TikTok">
-   </a>
-   <a href="https://www.youtube.com/@srfilif">
-      <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube">
-   </a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:5090CB,100:73143b&text=SrFilif&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Escritor%20%C2%B7%20Estudiante%20de%20Derecho%20y%20Econom%C3%ADa%20%C2%B7%20Desarrollador&descAlignY=60&descSize=16" alt="SrFilif" />
+
+[![Web](https://img.shields.io/badge/srfilif.dev-5090CB?style=flat)](https://www.srfilif.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srfilif/) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@srfilif) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white)](https://discordapp.com/users/992192916414005309) [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:srfilif@gmail.com)
+
 </div>
 
----
+## 👋 Hola, soy Andrés Felipe (SrFilif)
 
-<h3 align="center">🧰 Languages and Tools</h3>
-<p align="center">
-   <a href="https://srfilif.github.io">
-      <img src="https://skillicons.dev/icons?i=lua,html,css,js,ts,git,nodejs,python,mysql,php,vscode,bootstrap,c,cs,cpp" alt="Skills">
-   </a>
-</p>
+Escribo, estudio y construyo para entender el mundo. Soy **escritor**, **estudiante de Derecho y Economía** y **desarrollador de software** en Cali, Colombia.
 
----
+> *"De día estudio las leyes de los hombres y los mercados; de noche escribo historias y, a veces, las leyes de las máquinas."*
 
-  <details>
-<summary>
-      <samp>
-        <b>More Info</b>
-      </samp>
-    </summary>
+Creo que ningún saber está aislado: la novela explica el derecho, la economía explica la novela y el código lo pone todo a prueba. Por eso mis proyectos mezclan **software, derecho e inteligencia artificial**, con usuarios reales y consecuencias reales. Empecé creando gamemodes para MTA:SA, y desde ahí pasé por Minecraft, FiveM, Roblox, Unity y aplicaciones web. Hoy construyo productos completos de principio a fin y co-fundé **Fuzyum Studios**.
+
+**Ahora mismo**
+
+- 🛠️ Construyendo **Klymon**, un launcher y cliente de Minecraft
+- ⚖️ Explorando IA aplicada a normativa colombiana (**Lex Agent**)
+- ✍️ Escribiendo una novela
+- 📚 Estudiando Derecho y Economía · leyendo a Dostoievski
+
+## 🚀 Proyectos destacados
+
+### ⛏️ Klymon Launcher + Klymon Client &nbsp;·&nbsp; [`Srfilif/klymon`](https://github.com/Srfilif/klymon)
+
+Mi proyecto principal. Un launcher moderno de **Minecraft Java Edition**, hecho con Electron, React y TypeScript. Instala y lanza versiones reales, sin datos de mentira ni botones muertos.
+
+- **Klymon Client:** perfil propio sobre Fabric 1.21.1 con 16 mods de rendimiento y PvP, pantalla de título de marca, 9 módulos HUD configurables, toggle sprint/sneak y fullbright.
+- **Instalación real:** manifiestos oficiales de Mojang, descargas verificadas por SHA-1 con reanudación, y un runtime de Java provisionado de forma automática.
+- **Modloaders:** Fabric, Quilt, LegacyFabric, Forge y NeoForge.
+- **Contenido:** Modrinth (mods, resource packs, shaders), modpacks `.mrpack` y CurseForge.
+- **Cuentas:** Microsoft con tokens cifrados (`safeStorage`) y perfiles offline con UUID idéntico al de Java.
+- **Calidad de vida:** diagnóstico de crashes, skins en 3D, instancias aisladas con backups y UI en español e inglés.
+- **Plataforma web:** API en NestJS, landing, dashboard de usuario y panel de administración.
+
+`Electron` `React` `TypeScript` `NestJS` `PostgreSQL` `Vitest`
+
+### ⚖️ [Lex Agent](https://github.com/SrFilif/lex-agent)
+
+Asistente conversacional sobre **normativa colombiana** (contratación estatal y Constitución). Ofrece chat multi-turno con streaming, proyectos, archivos por proyecto, memoria, **citas verificables al fragmento** y datos de SECOP.
+
+`TypeScript` `IA` `LegalTech`
+
+### 🔒 [PDF Data Obfuscator](https://github.com/SrFilif/PDf-data-obfuscator)
+
+Elimina de forma **irreversible** el texto sensible de los PDF. No lo tapa con una capa ni lo desenfoca: lo remueve del documento con anotaciones de redacción, sanea el archivo al guardar y verifica que no queden rastros extraíbles.
+
+`Python` `PyMuPDF` `Privacidad`
+
+### Otros proyectos
+
+| Proyecto | Descripción | Stack |
+| --- | --- | --- |
+| 🏛️ **Camino Legal** | Asistente legal para el campo colombiano: redacta derechos de petición y revisa contratos con semáforo de riesgos, incluso sin señal. Hackatón. | LegalTech · Offline |
+| 🏢 **Fuzyum Studios** | Sitio del estudio de software que cofundé en Cali. | Web |
+| 🎓 **Zydra** | Plataforma educativa para la gestión académica. | Laravel · Tailwind · TypeScript |
+| 💬 [WhatsApp microservicio](https://github.com/SrFilif/whatsapp-microservicio) | Microservicio para usar WhatsApp Web. | Node.js |
+| 🎮 [Majestic RP](https://github.com/SrFilif/majesticrp) | Gamemode para MTA:SA con MySQL. | Lua |
+| 🅿️ [IDES Parking](https://github.com/SrFilif/ides-parking) | Software de parqueadero. | Laravel |
+| 📝 [ICFES App](https://github.com/SrFilif/icfes-app) | Simulacros tipo ICFES para estudiantes. | JavaScript |
+
+Hay más en [srfilif.dev/proyectos](https://www.srfilif.dev).
+
+## 🧰 Stack
+
 <div align="center">
-      <table>
-        <tr>
-          <td>
-            <a href="#--------">
-              <img
-                align="center"
-                alt="GitHub Stats"
-                src="https://github-readme-stats.vercel.app/api/?username=srfilif&show_icons=true&count_private=true&rank_icon=github&hide_border=true&theme=holi&font=Iosevka&title_color=73143b&icon_color=ececec"
-              />
-            </a>
-          </td>
-          <td>
-            <a href="#--------">
-              <img
-                align="center"
-                alt="Top Language"
-                src="https://github-readme-stats.vercel.app/api/top-langs/?username=srfilif&layout=compact&hide_border=true&font=Iosevka&title_color=73143b&icon_color=ececec&text_color=c1d9d9&langs_count=16&theme=holi"
-              />
-            </a>
-          </td>
-        </tr>
-      </table>
-    </div>
-  <p align="center">
-  <img
-src="https://capsule-render.vercel.app/api?type=waving&height=100&color=5090CB&reversal=false&textBg=false&section=footer"
-  />
-  </details>
-  ---
-<details>
-   <summary align="center"><h3>👨‍💻 My Coding Journey</h3></summary>
-   <p align="center">
-      My journey in programming began with game server development, specifically for MTA:SA, where I created gamemodes and shared scripts in forums and communities. 
-      I later expanded to other platforms like SAMP, Minecraft, FiveM, and Roblox, which helped me enhance my skills in various programming languages.
-   </p>
-   <p align="center">
-      Over time, I started creating games using Unity, GameMaker, and other engines, while also developing applications with tools like App Inventor and NetBeans. 
-      I’ve configured my own private servers (VPS) and worked on plugins in Eclipse.
-   </p>
-   <p align="center">
-      Currently, I am working on a Minecraft server called ToreMC, some Roblox games, and my most promising project, Filif TV+, where I invest most of my time.
-   </p>
-</details>
 
----
+**Lenguajes**<br>
+<img src="https://skillicons.dev/icons?i=ts,js,py,php,lua,cs,cpp,c,java,html,css" alt="Lenguajes" />
 
-<h3 align="center">📬 Contact Me</h3>
-<p align="center">
-   ✉️: <a href="mailto:srfilif@gmail.com">srfilif@gmail.com</a><br />
-   📞: `Not available at the moment`
-</p>
+**Frameworks y librerías**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,nodejs,laravel,astro,tailwind,bootstrap,electron,vite" alt="Frameworks" />
+
+**Datos y herramientas**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,prisma,docker,linux,git,github,vscode,blender,unity" alt="Datos y herramientas" />
+
+</div>
+
+## 📊 Actividad en GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/?username=srfilif&show_icons=true&count_private=true&hide_border=true&theme=default&title_color=73143b&icon_color=5090CB&text_color=444" alt="Estadísticas" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srfilif&layout=compact&hide_border=true&theme=default&title_color=73143b&text_color=444&langs_count=8" alt="Lenguajes principales" />
+
+
+</div>
+
+## ✍️ Más allá del código
+
+Escribo en mi blog sobre derecho, economía, literatura, filosofía y tecnología, y también estoy trabajando en una novela.
+
+- [El futuro de MTA:SA y su decadencia](https://www.srfilif.dev) · abril 2026
+- [¿Estudiar carreras tech es realmente el futuro?](https://www.srfilif.dev) · diciembre 2025
+
+## 📬 Hablemos
+
+¿Un proyecto, una oferta de trabajo o un libro que recomendar? Respondo todos los correos.
+
+[![Escríbeme](https://img.shields.io/badge/Escr%C3%ADbeme-srfilif%40gmail.com-73143b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srfilif@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:5090CB,100:73143b&section=footer" alt="" width="100%" />
